@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / model artifacts
+*.h5
+*.csv
+*.tflite
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# Env files
+.env
+*.env
